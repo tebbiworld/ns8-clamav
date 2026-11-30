@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1 — 2026-11-30
+
+- ClamAV 1.5.4 → 1.5.5 (automatic upstream update).
+
 ## 1.5.0 — 2026-10-18
 
 ### Added

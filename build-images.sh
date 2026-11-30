@@ -15,7 +15,7 @@ reponame="clamav"
 # ${CLAMAV_IMAGE} through the org.nethserver.images label. The image bundles
 # clamd, freshclam and an initial signature database; it is configured through
 # CLAMD_CONF_* / FRESHCLAM_CONF_* environment variables (see its entrypoint).
-clamav_image="docker.io/clamav/clamav:1.5.4"
+clamav_image="docker.io/clamav/clamav:1.5.5"
 
 # Web/REST front end, built here from web/ and pinned by the module with the
 # same tag as the module image (${CLAMAV_WEB_IMAGE}).
